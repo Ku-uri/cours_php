@@ -11,5 +11,3 @@
         <ul><a href="apropos.php">A propos</a></ul>
         <ul><a href="contact.php">Contact</a></ul>
     </nav>
-</body>
-</html>
